@@ -1,0 +1,11 @@
+let age;
+age = 18; 
+let userName; 
+userName = 'Kate'; 
+let isStudying; 
+isStudying = true; 
+let knowledge;
+knowledge = null; 
+let subject;
+subject = undefined; 
+console.log (age, userName, isStudying, knowledge, subject);
